@@ -41,16 +41,12 @@ I'm a **Full Stack Developer** (BS Software Engineering, COMSATS University Laho
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **🔐 VaultGuard** | Secrets vault for passwords, API keys, env variables and SSH keys. AES-256-GCM envelope encryption with per-user keys, MFA, audit logs, a security health score and rate-limited secret reveals. Unit tested with Vitest | Next.js, TypeScript, Better Auth, Drizzle ORM, PostgreSQL | Private repo, walkthrough on request |
-| **🤖 Pipeline** | GitHub CI/CD monitoring with **AI-assisted pull request reviews** using OpenAI. Connects repos through GitHub OAuth, reacts to live webhook events and sends email alerts | Next.js, React 19, TanStack Query, Supabase, OpenAI, Resend | Private repo, walkthrough on request |
-| **✍️ Riff** | Content repurposing engine that turns long-form sources into LinkedIn posts, tweets, email drafts and captions with AI | Next.js 15, Supabase, OpenRouter, shadcn/ui | Private repo, walkthrough on request |
-| **📄 Live Docs** | Real-time collaborative document editor inspired by Google Docs, with live cursors and multi-user editing | Next.js, TypeScript, Liveblocks, Lexical | [Live demo](https://live-docs-amber.vercel.app/) |
-| **🧩 Form Builder** | Drag-and-drop form builder with custom fields, validation and shareable form links | Next.js, Prisma, PostgreSQL, shadcn/ui | [Live demo](https://page-form-amber.vercel.app/) |
-| **🍎 AUREISE** | Native macOS wallpaper platform with video and dynamic wallpapers and battery-aware playback. Built spec-first with architecture decision records (in active development) | Swift 6, macOS 14+ | Private repo |
-| **🔑 Authentication and OAuth** | Full auth system with credentials, Google and GitHub sign-in | Next.js, NextAuth, Prisma, PostgreSQL | [Live demo](https://authentication-two-amber.vercel.app/) |
-| **🏥 Medicare** | Healthcare patient management app with appointment scheduling, built in a single day | Next.js, Appwrite, shadcn/ui | [Live demo](https://patient-management-liart.vercel.app/) |
+| **🔐 VaultGuard** | Secrets vault for passwords, API keys, env variables and SSH keys. AES-256-GCM envelope encryption with per-user keys, MFA, audit logs, a security health score and rate-limited secret reveals. Unit tested with Vitest | Next.js, TypeScript, Better Auth, Drizzle ORM, PostgreSQL | [Live on Vercel](https://vaultguard-two.vercel.app/) |
+| **🤖 Pipeline** | GitHub CI/CD monitoring with **AI-assisted pull request reviews** using OpenAI. Connects repos through GitHub OAuth, reacts to live webhook events and sends email alerts | Next.js, React 19, TanStack Query, Supabase, OpenAI, Resend | [Live on Vercel](https://ai-code-companion-eight.vercel.app/) |
+| **✍️ Riff** | Content repurposing engine that turns long-form sources into LinkedIn posts, tweets, email drafts and captions with AI | Next.js 15, Supabase, OpenRouter, shadcn/ui | [Live on Vercel](https://riff-wine.vercel.app/) |
+| **🍎 AUREISE** | Native macOS wallpaper platform with video and dynamic wallpapers and battery-aware playback. Built spec-first with architecture decision records (in active development) | Swift 6, macOS 14+ | Native app, no web deploy |
 
-More client work, including [One Consulting](https://one-consulting-jet.vercel.app/) (3D animations with Three.js) and [Car Hub](https://car-showcase-sigma-lac-56.vercel.app/), is on my [portfolio](https://sufyanazeem.vercel.app/).
+More client work is on my [portfolio](https://sufyanazeem.vercel.app/).
 
 ---
 
@@ -106,7 +102,6 @@ More client work, including [One Consulting](https://one-consulting-jet.vercel.a
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufyanazeem&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="150"/>
 </p>
-
 
 ---
 
