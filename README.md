@@ -106,9 +106,7 @@ More client work, including [One Consulting](https://one-consulting-jet.vercel.a
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufyanazeem&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="150"/>
 </p>
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sufyanazeem&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" width="95%"/>
-</p>
+
 
 ---
 
